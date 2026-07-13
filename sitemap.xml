@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://cloversites.com.br/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-<url><loc>https://cloversites.com.br/servicos.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://cloversites.com.br/modelos.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://cloversites.com.br/processo.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://cloversites.com.br/orcamento.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://cloversites.com.br/contato.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/servicos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/processo</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/orcamento</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/contato</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/clinica/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/restaurante/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/oficina/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/contabilidade/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/imobiliaria/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/academia/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/barbearia/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/construtora/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/dentista/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://cloversites.com.br/modelos/hotel/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

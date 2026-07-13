@@ -4,5 +4,5 @@
 <path d="M68 60L52 80L68 100" stroke="#F9FAFB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M92 60L108 80L92 100" stroke="#F9FAFB" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M87 56L73 104" stroke="#F9FAFB" stroke-width="9" stroke-linecap="round"/>
-<defs><linearGradient id="g" x1="42" y1="18" x2="118" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#22C55E"/><stop offset="1" stop-color="#16A34A"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="42" y1="18" x2="118" y2="142"><stop stop-color="#22C55E"/><stop offset="1" stop-color="#16A34A"/></linearGradient></defs>
 </svg>
